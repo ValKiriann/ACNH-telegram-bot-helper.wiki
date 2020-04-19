@@ -1,9 +1,8 @@
-# Welcome | Bienvenido/a
 **EN** [[images/extensible-markup-language-blue.png]] This wiki was writen in two languages. You can read it in English or in Spanish. I dont like the country flag distintive to represent languages. Instead, a combination of the universal icon of translation with a color with the two digit ISO code would represent the language. English would always be represented here with pastel blue.
 
 **ES** [[images/extensible-markup-language-purple.png]] Esta wiki se ha escrito en dos idiomas. Puedes leerla en Inglés y en Español. No me gusta usar banderas de país para distinguir idiomas así voy a usar el icono universal de traductor con un color y el código ISO de dos dígitos para representar los idiomas. El Español siempre va a ser representado por un color morado pastel.
 
-## What is this project? | ¿Qué es este proyecto?
+# What is this project? | ¿Qué es este proyecto?
 
 **EN** [[images/extensible-markup-language-blue.png]] I began this pet project in response to the need to automate a telegram group about ACNH (Animal Crossing: New Horizons). I created a telegram group in which close friends we could share the selling and buying prices for turnips to improve our chances of getting always the best deal.
 
